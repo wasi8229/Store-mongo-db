@@ -1,0 +1,21 @@
+{
+  "siteName": "Verdant Aura",
+  "tagline": "Natural products with scientific quality.",
+  "mfgVideoUrl": "https://assets.mixkit.co/videos/preview/mixkit-pouring-essential-oil-into-a-bottle-41481-large.mp4",
+  "heroVideoUrl": "https://assets.mixkit.co/videos/preview/mixkit-distilling-herbal-liquids-in-laboratory-41484-large.mp4",
+  "bannerText": "SUMMER HEALING: GET 15% OFF ALL HERBAL PRODUCTS!",
+  "bannerDiscount": "15% OFF",
+  "themeColorPrimary": "#4F7C3A",
+  "themeColorSecondary": "#6F9F48",
+  "themeColorAccent": "#C8A45A",
+  "enableFloatingLeaves": true,
+  "enable3DRotation": true,
+  "enableInteractiveLights": true,
+  "enableFlashSale": true,
+  "contactAddress": "Sector C DHA Phase 5, Lahore, Pakistan",
+  "contactPhone": "+92 321 4567890",
+  "contactEmail": "support@verdantaura.com",
+  "mapOfficeName": "Verdant Head Office",
+  "mapCoordinates": "DHA Phase 5, Lahore",
+  "mapStatusText": "● Open for walk-ins (09:00 - 18:00)"
+}
